@@ -1,0 +1,6 @@
+google-adk
+google-adk[extensions]
+langchain-tavily
+streamlit
+aiosqlite
+litellm
